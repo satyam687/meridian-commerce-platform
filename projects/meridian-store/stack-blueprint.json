@@ -1,0 +1,51 @@
+{
+  "platform": "Meridian Commerce Platform",
+  "version": "1.0.0",
+  "layers": [
+    {
+      "id": "frontend",
+      "layer": "Frontend",
+      "technologies": "HTML5, CSS3, JavaScript (TypeScript on select surfaces), React, AngularJS, Redux",
+      "notes": "Core storefront pages rely heavily on custom rendering and internal UI libraries, with React/Node.js appearing on specific subdomains or newer flows.",
+      "localImplementation": "Custom HTML5/CSS3/JS storefront with modular UI component renderer (internal library pattern) and a real Redux-style unidirectional store (actions, reducers, middleware telemetry, selectors).",
+      "liveFiles": ["frontend/index.html", "frontend/styles.css", "frontend/js/store.js", "frontend/js/components.js"],
+      "endpoints": ["/"]
+    },
+    {
+      "id": "backend",
+      "layer": "Backend & Services",
+      "technologies": "Python, Node.js (select subdomains), plus legacy/specialized languages like Perl or Ruby in specific areas",
+      "notes": "Java and Python are widely associated with high-throughput services; exact per-service stacks stay internal.",
+      "localImplementation": "Python 3.13 REST service tier handling catalog, search, pricing, recommendations, cart, orders, and analytics; Node.js edge gateway/BFF handling API Gateway routing, response caching, and edge headers.",
+      "liveFiles": ["backend/server.py", "backend/services.py", "gateway/server.js"],
+      "endpoints": ["/api/products", "/api/cart", "/api/orders", "/api/health"]
+    },
+    {
+      "id": "databases",
+      "layer": "Databases & Storage",
+      "technologies": "DynamoDB, Amazon S3, Amazon Redshift, MySQL (plus internal datastores)",
+      "notes": "Mix of NoSQL/key-value, relational, object storage, and warehousing depending on latency and query patterns.",
+      "localImplementation": "SQLite using MySQL-compatible DDL (relational catalog & orders), JSON key-value document store mirroring DynamoDB (carts, sessions, A/B assignments), local bucket folder mirroring S3 (assets & order receipts), and JSONL event log mirroring Redshift (analytics warehouse).",
+      "liveFiles": ["data/schema.sql", "backend/storage.py", "data/dynamodb_kv.json", "data/redshift_events.jsonl", "data/s3_bucket/"],
+      "endpoints": ["/api/storage/inspector"]
+    },
+    {
+      "id": "cloud",
+      "layer": "Cloud & Delivery",
+      "technologies": "AWS (EC2, VPC, EBS, Route 53, CloudFront, API Gateway, Kinesis, CloudWatch), HTTP/3, Akamai (edge/CDN roles)",
+      "notes": "Networking and edge routing combine Amazon infrastructure with third-party CDN/proxy layers on certain paths.",
+      "localImplementation": "Node.js gateway emits HTTP/3 Alt-Svc, Akamai/CloudFront-style X-Edge-Cache headers, and CloudWatch-style live latency/throughput metrics; Kinesis-style event ingestion feeds the local warehouse; AWS production mapping documented in deploy/aws-reference.md.",
+      "liveFiles": ["gateway/server.js", "deploy/aws-reference.md"],
+      "endpoints": ["/api/metrics", "/api/health"]
+    },
+    {
+      "id": "ai",
+      "layer": "AI, Search & Analytics",
+      "technologies": "Internal ranking/recommendation systems, AWS ML services (e.g., SageMaker), Adobe Analytics (select subdomains), A/B testing",
+      "notes": "Search, pricing, and personalization are decoupled behind APIs.",
+      "localImplementation": "Decoupled Search ranking API (BM25-inspired weighted relevance + score breakdown), Recommendation API (affinity + co-view + rating scoring), Dynamic Pricing API (inventory/demand curve + member tier), A/B Experiment engine (live Variant A/B switch), and real-time analytics funnel.",
+      "liveFiles": ["backend/services.py", "frontend/js/api.js"],
+      "endpoints": ["/api/search", "/api/recommendations", "/api/pricing", "/api/ab-test", "/api/events", "/api/analytics"]
+    }
+  ]
+}

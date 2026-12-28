@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F5F2"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <linearGradient id="slateTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A515E"/>
+      <stop offset="100%" stop-color="#272B33"/>
+    </linearGradient>
+    <linearGradient id="slateFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E2127"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dx="0" dy="16"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.19"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="480" height="400" fill="url(#bg)"/>
+  <ellipse cx="240" cy="292" rx="154" ry="24" fill="#000" opacity="0.11"/>
+  <g filter="url(#drop)" transform="translate(88, 128)">
+    <!-- Isometric top bevel -->
+    <polygon points="36,0 268,0 304,54 0,54" fill="url(#slateTop)" stroke="#6B7280" stroke-width="1"/>
+    <!-- Front face with 4 high-output ports -->
+    <rect x="0" y="54" width="304" height="86" rx="14" fill="url(#slateFront)" stroke="#374151" stroke-width="1.5"/>
+    <!-- Subtle power label line -->
+    <rect x="28" y="24" width="54" height="4" rx="2" fill="#9CA3AF" opacity="0.5"/>
+    <!-- USB-C port 1 -->
+    <rect x="42" y="88" width="34" height="16" rx="8" fill="#0B0C0F" stroke="#6B7280" stroke-width="2"/>
+    <rect x="48" y="94" width="22" height="4" rx="2" fill="#3B82F6"/>
+    <!-- USB-C port 2 -->
+    <rect x="98" y="88" width="34" height="16" rx="8" fill="#0B0C0F" stroke="#6B7280" stroke-width="2"/>
+    <rect x="104" y="94" width="22" height="4" rx="2" fill="#9CA3AF"/>
+    <!-- USB-C port 3 -->
+    <rect x="154" y="88" width="34" height="16" rx="8" fill="#0B0C0F" stroke="#6B7280" stroke-width="2"/>
+    <rect x="160" y="94" width="22" height="4" rx="2" fill="#9CA3AF"/>
+    <!-- USB-A port -->
+    <rect x="214" y="86" width="46" height="20" rx="4" fill="#0B0C0F" stroke="#6B7280" stroke-width="2"/>
+    <rect x="220" y="91" width="34" height="6" rx="1" fill="#1D4ED8"/>
+    <!-- Status LED -->
+    <circle cx="278" cy="96" r="3" fill="#10B981"/>
+  </g>
+</svg>

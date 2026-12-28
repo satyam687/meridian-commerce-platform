@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/><stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14"/><feOffset dx="0" dy="16"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.2"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="480" height="400" fill="url(#bg)"/>
+  <ellipse cx="240" cy="348" rx="92" ry="14" fill="#1E3A8A" opacity="0.14"/>
+  <g filter="url(#drop)" transform="translate(158, 52)">
+    <rect x="0" y="0" width="164" height="288" rx="34" fill="url(#case)" stroke="#64748B" stroke-width="3"/>
+    <!-- Camera bumper -->
+    <rect x="18" y="18" width="68" height="72" rx="18" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+    <circle cx="38" cy="38" r="12" fill="#020617" stroke="#64748B" stroke-width="2"/>
+    <circle cx="38" cy="68" r="12" fill="#020617" stroke="#64748B" stroke-width="2"/>
+    <circle cx="68" cy="54" r="10" fill="#020617" stroke="#64748B" stroke-width="2"/>
+    <!-- Magnetic charge ring -->
+    <circle cx="82" cy="176" r="46" stroke="#F8FAFC" stroke-width="8" opacity="0.88"/>
+    <rect x="78" y="226" width="8" height="28" rx="4" fill="#F8FAFC" opacity="0.88"/>
+  </g>
+</svg>

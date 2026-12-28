@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F5F2"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CFC8BC"/>
+      <stop offset="32%" stop-color="#EAE5DC"/>
+      <stop offset="70%" stop-color="#D4CEC2"/>
+      <stop offset="100%" stop-color="#B7B0A4"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A1D22"/>
+      <stop offset="40%" stop-color="#353B45"/>
+      <stop offset="100%" stop-color="#16191E"/>
+    </linearGradient>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dx="0" dy="16"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="480" height="400" fill="url(#bg)"/>
+  <ellipse cx="240" cy="340" rx="82" ry="14" fill="#000" opacity="0.09"/>
+  <g filter="url(#drop)" transform="translate(166, 68)">
+    <!-- Ceramic-matte vessel body -->
+    <path d="M12 46 L136 46 L124 252 C123 266, 111 274, 96 274 L52 274 C37 274, 25 266, 24 252 Z" fill="url(#body)"/>
+    <!-- Steel lip ring -->
+    <rect x="10" y="39" width="128" height="9" rx="2" fill="#BFC4CE"/>
+    <!-- Dark matte sip lid -->
+    <path d="M6 20 C6 12, 16 8, 26 8 L122 8 C132 8, 142 12, 142 20 L140 42 L8 42 Z" fill="url(#lid)"/>
+    <ellipse cx="74" cy="12" rx="64" ry="8" fill="#2A2F37" stroke="#4B5563" stroke-width="1"/>
+    <!-- Sip spout recess -->
+    <ellipse cx="102" cy="12" rx="14" ry="4" fill="#0F1115"/>
+    <!-- Subtle vertical highlight -->
+    <path d="M36 60 L44 248" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.4"/>
+    <!-- Minimal cobalt base ring accent -->
+    <path d="M26 244 Q74 250 122 244" stroke="#9C9588" stroke-width="1.5" fill="none"/>
+  </g>
+</svg>

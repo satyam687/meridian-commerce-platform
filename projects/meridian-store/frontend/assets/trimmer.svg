@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F5F2"/><stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="65%" stop-color="#DCE1E8"/><stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dx="0" dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="480" height="400" fill="url(#bg)"/>
+  <ellipse cx="240" cy="340" rx="110" ry="15" fill="#000" opacity="0.09"/>
+  <g filter="url(#drop)" transform="translate(152, 270) rotate(-42)">
+    <rect x="0" y="0" width="220" height="58" rx="26" fill="url(#body)"/>
+    <rect x="38" y="12" width="112" height="34" rx="16" fill="#CBD5E1"/>
+    <rect x="164" y="16" width="32" height="26" rx="12" fill="#84CC16"/>
+    <circle cx="180" cy="29" r="5" fill="#FFFFFF"/>
+    <path d="M216 16 L246 12 L246 46 L216 42 Z" fill="#1F2937"/>
+    <rect x="244" y="0" width="22" height="58" rx="6" fill="#84CC16"/>
+    <rect x="256" y="-8" width="12" height="74" rx="4" fill="#E2E8F0" stroke="#475569" stroke-width="1.5"/>
+  </g>
+</svg>

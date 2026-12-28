@@ -1,0 +1,76 @@
+{
+  "carts": {
+    "sess-35ybyldx": {
+      "p-mob-01": 1
+    }
+  },
+  "wishlists": {},
+  "sessions": {
+    "demo-session": {
+      "created_at": "2026-12-19T14:00:00Z",
+      "ab_variant": "A",
+      "member_tier": "prime",
+      "viewed_categories": [
+        "Audio",
+        "Workspace"
+      ],
+      "recent_views": [
+        "p-anc-01",
+        "p-kbd-02"
+      ]
+    },
+    "sess-35ybyldx": {
+      "created_at": "2026-12-19T15:38:06Z",
+      "ab_variant": "B",
+      "member_tier": "prime",
+      "viewed_categories": [
+        "Mobiles",
+        "Personal Care"
+      ],
+      "recent_views": [
+        "p-mob-01",
+        "p-trm-03"
+      ]
+    },
+    "verify-v2": {
+      "created_at": "2026-12-25T10:12:47Z",
+      "ab_variant": "A",
+      "member_tier": "standard",
+      "viewed_categories": [],
+      "recent_views": [],
+      "location": "Jabalpur 482001",
+      "coupon_code": "SPIN150",
+      "coupon_value": 150
+    },
+    "sess-re3987h0": {
+      "created_at": "2026-12-28T03:55:15Z",
+      "ab_variant": "A",
+      "member_tier": "standard",
+      "viewed_categories": [],
+      "recent_views": [],
+      "coupon_code": "SPIN300",
+      "coupon_value": 300
+    }
+  },
+  "ab_experiments": {
+    "exp_storefront_hero_v2": {
+      "name": "Storefront Hero & Ranking Layout v2",
+      "status": "RUNNING",
+      "variants": {
+        "A": {
+          "label": "Control (Editorial)",
+          "hero_cta": "Explore Collection",
+          "card_density": "spacious",
+          "rec_strategy": "balanced"
+        },
+        "B": {
+          "label": "Treatment (Value & Velocity)",
+          "hero_cta": "Shop Top Ranked Deals",
+          "card_density": "compact",
+          "rec_strategy": "conversion_boost"
+        }
+      }
+    }
+  },
+  "auth_tokens": {}
+}

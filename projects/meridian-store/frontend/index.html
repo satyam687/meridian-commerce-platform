@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meridian.in — Advanced Full-Stack Marketplace &amp; Cloud Platform</title>
+  <meta name="description" content="Enterprise-grade full-stack marketplace built on a 5-layer architecture: auth, reviews, comparison matrix, faceted search, order tracking, admin console, rate-limited gzip gateway, and A/B analytics." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23131921'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial' font-weight='900' font-size='17' fill='%23FFFFFF'%3Em%3C/text%3E%3Cpath d='M7 24 Q16 29 25 23' stroke='%23FF9900' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="mkt-header" id="site-header"></header>
+    <main class="mkt-main" id="site-main"></main>
+    <footer class="mkt-footer" id="site-footer"></footer>
+  </div>
+
+  <!-- Left All-Categories Menu Drawer -->
+  <div class="overlay" id="menu-overlay" aria-hidden="true"></div>
+  <aside class="drawer drawer-left" id="menu-drawer" aria-label="All categories menu"></aside>
+
+  <!-- Right Slide-over Cart & Checkout Drawer -->
+  <div class="overlay" id="cart-overlay" aria-hidden="true"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Shopping cart"></aside>
+
+  <!-- Right Slide-over Wishlist Drawer -->
+  <div class="overlay" id="wish-overlay" aria-hidden="true"></div>
+  <aside class="drawer" id="wish-drawer" aria-label="Saved wishlist"></aside>
+
+  <!-- Product Detail Modal (with Verified Reviews) -->
+  <div class="modal-backdrop" id="product-modal-backdrop" aria-hidden="true">
+    <div class="modal-card" id="product-modal" role="dialog" aria-modal="true" aria-label="Product details"></div>
+  </div>
+
+  <!-- Delivery Location Modal -->
+  <div class="modal-backdrop" id="location-modal-backdrop" aria-hidden="true">
+    <div class="modal-card modal-sm" id="location-modal" role="dialog" aria-modal="true" aria-label="Update delivery location"></div>
+  </div>
+
+  <!-- Sign In / Register / Profile Modal -->
+  <div class="modal-backdrop" id="auth-modal-backdrop" aria-hidden="true">
+    <div class="modal-card modal-sm" id="auth-modal" role="dialog" aria-modal="true" aria-label="Account authentication"></div>
+  </div>
+
+  <!-- Product Comparison Matrix Modal -->
+  <div class="modal-backdrop" id="compare-modal-backdrop" aria-hidden="true">
+    <div class="modal-card" id="compare-modal" role="dialog" aria-modal="true" aria-label="Compare products"></div>
+  </div>
+
+  <!-- Keyboard Shortcuts Modal -->
+  <div class="modal-backdrop" id="shortcuts-modal-backdrop" aria-hidden="true">
+    <div class="modal-card modal-sm" id="shortcuts-modal" role="dialog" aria-modal="true" aria-label="Keyboard shortcuts"></div>
+  </div>
+
+  <!-- Docked Floating Product Comparison Tray -->
+  <div class="compare-tray" id="compare-tray" aria-live="polite"></div>
+
+  <!-- Toast stack -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

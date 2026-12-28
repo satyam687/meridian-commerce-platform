@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F5F2"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF1F4"/>
+      <stop offset="50%" stop-color="#CBD0D8"/>
+      <stop offset="100%" stop-color="#9CA3AF"/>
+    </linearGradient>
+    <linearGradient id="blueKey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <filter id="drop" x="-25%" y="-25%" width="150%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dx="0" dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="480" height="400" fill="url(#bg)"/>
+  <ellipse cx="240" cy="285" rx="170" ry="22" fill="#000" opacity="0.08"/>
+  <g filter="url(#drop)" transform="translate(56, 128) rotate(-4 184 74)">
+    <!-- Lower milled chassis edge -->
+    <rect x="0" y="14" width="368" height="142" rx="18" fill="#8C93A0"/>
+    <!-- Top aluminum plate -->
+    <rect x="0" y="0" width="368" height="142" rx="18" fill="url(#frame)" stroke="#B8BEC9" stroke-width="1.5"/>
+    <!-- Recessed key well -->
+    <rect x="16" y="14" width="336" height="114" rx="10" fill="#DDE1E8"/>
+    <!-- Keycaps -->
+    <g>
+      <!-- Row 1 -->
+      <rect x="24" y="22" width="24" height="18" rx="4" fill="#1D4ED8"/>
+      <rect x="52" y="22" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="80" y="22" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="108" y="22" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="136" y="22" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="164" y="22" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="192" y="22" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="220" y="22" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="248" y="22" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="276" y="22" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="304" y="22" width="40" height="18" rx="4" fill="#2A2F38"/>
+      <!-- Row 2 -->
+      <rect x="24" y="45" width="34" height="18" rx="4" fill="#2A2F38"/>
+      <rect x="62" y="45" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="90" y="45" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="118" y="45" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="146" y="45" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="174" y="45" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="202" y="45" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="230" y="45" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="258" y="45" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="286" y="45" width="58" height="18" rx="4" fill="#2A2F38"/>
+      <!-- Row 3 -->
+      <rect x="24" y="68" width="42" height="18" rx="4" fill="#2A2F38"/>
+      <rect x="70" y="68" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="98" y="68" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="126" y="68" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="154" y="68" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="182" y="68" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="210" y="68" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="238" y="68" width="24" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="266" y="68" width="78" height="18" rx="4" fill="url(#blueKey)"/>
+      <!-- Row 4 -->
+      <rect x="24" y="91" width="32" height="18" rx="4" fill="#2A2F38"/>
+      <rect x="60" y="91" width="30" height="18" rx="4" fill="#2A2F38"/>
+      <rect x="94" y="91" width="142" height="18" rx="4" fill="#F8F9FA"/>
+      <rect x="240" y="91" width="30" height="18" rx="4" fill="#2A2F38"/>
+      <rect x="274" y="91" width="34" height="18" rx="4" fill="#2A2F38"/>
+      <rect x="312" y="91" width="32" height="18" rx="4" fill="#2A2F38"/>
+    </g>
+    <!-- Rotary encoder knob -->
+    <circle cx="342" cy="18" r="0" fill="#1D2026"/>
+  </g>
+</svg>

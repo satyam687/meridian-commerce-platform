@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F5F2"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <linearGradient id="lampMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A3F47"/>
+      <stop offset="50%" stop-color="#1E2127"/>
+      <stop offset="100%" stop-color="#0F1114"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.48"/>
+      <stop offset="65%" stop-color="#FEF3C7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FEF3C7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dx="0" dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="480" height="400" fill="url(#bg)"/>
+  <!-- Light pool on desk -->
+  <ellipse cx="182" cy="336" rx="115" ry="22" fill="#FDE68A" opacity="0.28"/>
+  <polygon points="122,126 246,112 308,334 62,334" fill="url(#beam)"/>
+  <g filter="url(#drop)">
+    <!-- Heavy base -->
+    <rect x="244" y="318" width="136" height="18" rx="9" fill="url(#lampMetal)"/>
+    <!-- Cantilevered stem -->
+    <path d="M326 320 L306 106" stroke="url(#lampMetal)" stroke-width="14" stroke-linecap="round"/>
+    <!-- Machined pivot joint -->
+    <circle cx="306" cy="106" r="12" fill="#4B5563" stroke="#181A1F" stroke-width="3"/>
+    <!-- Floating LED bar -->
+    <rect x="108" y="96" width="210" height="16" rx="8" transform="rotate(-4 213 104)" fill="url(#lampMetal)"/>
+    <!-- Warm diffuser strip -->
+    <rect x="122" y="109" width="150" height="5" rx="2.5" transform="rotate(-4 197 111)" fill="#FEF3C7"/>
+    <!-- Subtle touch control dot -->
+    <circle cx="294" cy="99" r="3" fill="#60A5FA"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F5F2"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3F444E"/>
+      <stop offset="50%" stop-color="#1E2126"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B6BCC6"/>
+      <stop offset="50%" stop-color="#F1F3F6"/>
+      <stop offset="100%" stop-color="#8A929E"/>
+    </linearGradient>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+      <feOffset dx="0" dy="18"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.18"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="480" height="400" fill="url(#bg)"/>
+  <ellipse cx="240" cy="340" rx="112" ry="16" fill="#000" opacity="0.09"/>
+  <g filter="url(#drop)">
+    <path d="M124 202 C124 84, 356 84, 356 202" stroke="url(#shell)" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M138 196 C138 98, 342 98, 342 196" stroke="#4B5563" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.6"/>
+    <path d="M124 190 L134 258" stroke="url(#metal)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M356 190 L346 258" stroke="url(#metal)" stroke-width="8" stroke-linecap="round"/>
+    <!-- Inner plush cushions -->
+    <ellipse cx="166" cy="264" rx="26" ry="58" fill="#17191E"/>
+    <ellipse cx="314" cy="264" rx="26" ry="58" fill="#17191E"/>
+    <!-- Outer machined cups -->
+    <rect x="114" y="206" width="52" height="116" rx="26" fill="url(#shell)"/>
+    <rect x="314" y="206" width="52" height="116" rx="26" fill="url(#shell)"/>
+    <!-- Acoustic grill accents -->
+    <ellipse cx="136" cy="264" rx="12" ry="38" stroke="#6B7280" stroke-width="1.5" opacity="0.55"/>
+    <ellipse cx="344" cy="264" rx="12" ry="38" stroke="#6B7280" stroke-width="1.5" opacity="0.55"/>
+    <line x1="126" y1="224" x2="126" y2="246" stroke="#9CA3AF" stroke-width="1.5" opacity="0.45"/>
+    <circle cx="344" cy="306" r="3" fill="#3B82F6"/>
+  </g>
+</svg>

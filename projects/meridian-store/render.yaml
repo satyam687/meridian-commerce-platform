@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: meridian-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile.backend
+    envVars:
+      - key: MERIDIAN_HOST
+        value: "0.0.0.0"
+      - key: MERIDIAN_PORT
+        value: "8000"
+    healthCheckPath: /api/health
+
+  - type: web
+    name: meridian-gateway
+    runtime: docker
+    dockerfilePath: ./Dockerfile.gateway
+    envVars:
+      - key: GATEWAY_HOST
+        value: "0.0.0.0"
+      - key: GATEWAY_PORT
+        value: "3000"
+      - key: ORIGIN_HOST
+        fromService:
+          type: web
+          name: meridian-backend
+          property: host
+      - key: ORIGIN_PORT
+        value: "8000"
+    healthCheckPath: /gateway/health
