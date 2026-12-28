@@ -17,7 +17,7 @@ const path = require("node:path");
 const crypto = require("node:crypto");
 const zlib = require("node:zlib");
 
-const GATEWAY_PORT = Number(process.env.GATEWAY_PORT || 3000);
+const GATEWAY_PORT = Number(process.env.PORT || process.env.GATEWAY_PORT || 3000);
 const GATEWAY_HOST = process.env.GATEWAY_HOST || "127.0.0.1";
 const ORIGIN_HOST = process.env.ORIGIN_HOST || "127.0.0.1";
 const ORIGIN_PORT = Number(process.env.ORIGIN_PORT || 8000);

@@ -714,7 +714,7 @@ class MeridianHandler(BaseHTTPRequestHandler):
 
 
 def main() -> None:
-    port = int(os.environ.get("MERIDIAN_PORT", "8000"))
+    port = int(os.environ.get("PORT") or os.environ.get("MERIDIAN_PORT") or "8000")
     host = os.environ.get("MERIDIAN_HOST", "127.0.0.1")
     server = ThreadingHTTPServer((host, port), MeridianHandler)
     print(f"Meridian Commerce Platform running at http://{host}:{port}")
