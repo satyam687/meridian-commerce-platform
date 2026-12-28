@@ -1,0 +1,14 @@
+{
+  "name": "meridian-commerce-platform",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Zero-dependency 5-layer e-commerce storefront, API gateway, and analytics platform.",
+  "main": "gateway/server.js",
+  "scripts": {
+    "start": "node gateway/server.js",
+    "check": "node --check gateway/server.js && node --check frontend/js/data.js && node --check frontend/js/store.js && node --check frontend/js/api.js && node --check frontend/js/components.js && node --check frontend/js/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

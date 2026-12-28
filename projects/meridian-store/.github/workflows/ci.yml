@@ -1,0 +1,48 @@
+name: CI — Syntax & Build Checks
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check Python syntax
+        run: python -m py_compile backend/__init__.py backend/storage.py backend/services.py backend/server.py
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check gateway/server.js
+          node --check frontend/js/data.js
+          node --check frontend/js/store.js
+          node --check frontend/js/api.js
+          node --check frontend/js/components.js
+          node --check frontend/js/app.js
+
+      - name: Smoke-test Python origin & Node.js gateway
+        run: |
+          python backend/server.py &
+          PY_PID=$!
+          node gateway/server.js &
+          GW_PID=$!
+          sleep 2
+          curl -sf http://127.0.0.1:8000/api/health
+          curl -sf http://127.0.0.1:3000/gateway/health
+          curl -sf http://127.0.0.1:3000/api/products | grep -q "Nova M4 Pro 5G"
+          kill $GW_PID $PY_PID

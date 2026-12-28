@@ -1,0 +1,1 @@
+# Meridian.in Python backend uses Python 3.13 standard library only (zero external pip dependencies).
